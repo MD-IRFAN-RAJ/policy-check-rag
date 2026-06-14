@@ -1,0 +1,11 @@
+{
+  "forbidden_phrases": [
+    "share your password",
+    "api key",
+    "send customer data externally"
+  ],
+  "required_any": [
+    ["approved systems", "authorized systems"],
+    ["respectful language", "professional language"]
+  ]
+}

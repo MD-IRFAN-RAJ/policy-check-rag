@@ -1,0 +1,4 @@
+google-genai>=1.20.0
+pypdf>=5.6.0
+python-dotenv>=1.0.1
+streamlit>=1.46.0
